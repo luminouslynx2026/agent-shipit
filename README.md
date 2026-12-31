@@ -50,7 +50,7 @@ ln -s "$(pwd)/agent-shipit/agent-shipit" .agents/skills/agent-shipit
 
 Or with the skills CLI: `npx skills add luminouslynx2026/agent-shipit`
 
-The scripts need only **git + Python 3.8+** (stdlib only, zero dependencies).
+The scripts need only **git + Python 3.10+** (stdlib only, zero dependencies).
 
 ## Why agents shouldn't grade their own homework
 

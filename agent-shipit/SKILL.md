@@ -2,7 +2,7 @@
 name: agent-shipit
 description: Deterministic pre-flight verification and release for AI agent work. Use before declaring any task done, before opening a PR, before committing to main, or when the user asks to "ship", "release", "verify the work", or "check if it's ready". Runs executable checks (dirty files, secrets, debug artifacts, new TODOs, dependency changes, version bump, changelog) that are impossible to skip or hallucinate — unlike prose-only checklists.
 license: MIT
-compatibility: Requires git and Python 3.8+. Works in any repository; language-agnostic with extra checks for Python, JavaScript and TypeScript.
+compatibility: Requires git and Python 3.10+. Works in any repository; language-agnostic with extra checks for Python, JavaScript and TypeScript.
 metadata:
   author: luminouslynx2026
   version: "1.0.0"
