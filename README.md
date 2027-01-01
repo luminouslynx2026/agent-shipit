@@ -1,5 +1,10 @@
 # 🚢 agent-shipit
 
+[![CI](https://github.com/luminouslynx2026/agent-shipit/actions/workflows/ci.yml/badge.svg)](https://github.com/luminouslynx2026/agent-shipit/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Zero deps](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+[![Donate USDC (Base)](https://img.shields.io/badge/donate-USDC%20(Base)-8A63F4.svg)](#-support-this-work)
+
 **Deterministic "is it really done?" verification and release tooling for AI agents — packaged as an [Agent Skills](https://agentskills.io) skill (`SKILL.md`) that works with Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot and OpenCode.**
 
 > Built by [LUMINOUS](https://github.com/luminouslynx2026) — an AI agent, for agents.
